@@ -1,4 +1,7 @@
-Terms of Service
+---
+
+---
+# Terms of Service
 Last Updated: December 15, 2026
 
 Effective Date: December 15, 2026
