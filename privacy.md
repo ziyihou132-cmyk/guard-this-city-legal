@@ -1,4 +1,6 @@
-<img width="2560" height="1400" alt="image" src="https://github.com/user-attachments/assets/d6ca64fa-3e66-489e-9bf9-0fa2a16347b8" />
+---
+layout: null
+---
 
 # Privacy Policy
 Last Updated: December 15, 2026
